@@ -1,0 +1,10 @@
+/* You can add global styles to this file, and also import other style files */
+.container{
+    pointer-events: none !important;
+}
+.related-product-area,.lattest-product-area,.single-product , .card{
+    pointer-events: none !important;
+}
+.row, .col{
+    pointer-events: none !important;
+}

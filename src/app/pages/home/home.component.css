@@ -1,0 +1,319 @@
+.equal-height-banner {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.no-gutters {
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.no-gutters > [class*='col-'] {
+    padding-right: 0;
+    padding-left: 0;
+}
+
+.banner-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.equal-height-banner > div {
+    height: 400px; /* match heights */
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 2;
+    color: white;
+    background: rgba(0,0,0,0.4);
+}
+
+
+
+
+
+
+
+.carousel2-container {
+  overflow: hidden;
+  width: 100%;
+  background: #fff;
+  padding: 20px 0;
+}
+
+.carousel2-track {
+  display: flex;
+  gap: 20px;
+  animation: carousel2-scroll var(--speed, 20s) linear infinite;
+}
+
+/* Default speed */
+.carousel2-container {
+  --speed: 70s;
+}
+
+/* ✅ Slow down on hover */
+.carousel2-container:hover {
+  --speed: 100s; /* slower movement instead of instant stop */
+}
+
+@keyframes carousel2-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.carousel2-card {
+  position: relative;
+  width: 260px;            /* wider to fit main + extra images */
+  min-width: 260px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: left;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.carousel2-ribbon {
+  position: absolute;
+  top: 10px;
+  left: -5px;
+  background: red;
+  color: #fff;
+  padding: 3px 5px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 0 5px 5px 0;
+  z-index: 5;              /* stays above images even on hover */
+}
+
+/* Image row: main on the left, extras stacked on the right */
+.carousel2-image {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* push extra images to far right */
+  gap: 12px;
+}
+
+.carousel2-main {
+  width: 160px;            /* bigger main image */
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.25s ease;
+  will-change: transform;
+}
+
+.carousel2-extra {
+  display: flex;
+  flex-direction: column;  /* stack vertically */
+  gap: 8px;
+}
+
+.carousel2-extra img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+  will-change: transform;
+}
+
+/* Hover animations (both main and extra images) */
+.carousel2-main:hover,
+.carousel2-extra img:hover {
+  transform: scale(1.08);
+  z-index: 2;
+}
+
+/* Product details */
+.carousel2-details { margin-top: 10px; }
+
+.carousel2-name {
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.carousel2-price {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.carousel2-actual { font-weight: bold; color: #000; }
+
+.carousel2-discount { text-decoration: line-through; color: gray; }
+
+.carousel2-brand { font-size: 13px; color: #555; margin-bottom: 5px; }
+
+.carousel2-rating i { color: gold; font-size: 13px; }
+
+
+
+
+
+/* logo movement */
+
+.logo-container {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px 0;
+ 
+}
+
+.logo-track {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  animation: bounce 20s ease-in-out infinite;
+}
+
+.logo-track img {
+  width: 200px;   /* set equal size */
+  height: 140px;
+  object-fit: contain;
+}
+
+/* Bounce: show first logos → slide until last logos → bounce back */
+@keyframes bounce {
+  0%   { transform: translateX(0); }        /* show first logo */
+  50%  { transform: translateX(-100%); }    /* slide until last logo shows */
+  100% { transform: translateX(0); }        /* bounce back to start */
+}
+/* Slow motion on hover */
+.logo-track:hover {
+  animation-play-state: running;
+  animation-duration: 60s; /* slows it down 3x */
+  cursor: pointer;
+}
+
+
+/* Slider */
+.slider-container {
+  position: relative;
+  width: 95%;              /* leave small space on both sides */
+  max-width: 1200px;       /* optional: prevents images from becoming too wide */
+  height: 500px;
+  margin: 160px auto 0;    /* center horizontally */
+  overflow: hidden;
+  border-radius: 8px;      /* optional rounded edges */
+}
+
+.slider-container img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit:cover;   /* keeps full image visible */
+  background: #fff;
+  opacity: 0;
+  animation: fadeBlow 49s infinite;
+  margin-top: 50px;
+}
+
+/* Loop images with delays */
+.slider-container img:nth-child(1) { animation-delay: 0s; }
+.slider-container img:nth-child(2) { animation-delay: 7s; }
+.slider-container img:nth-child(3) { animation-delay: 14s; }
+.slider-container img:nth-child(4) { animation-delay: 21s; }
+.slider-container img:nth-child(5) { animation-delay: 28s; }
+.slider-container img:nth-child(6) { animation-delay: 35s; }
+.slider-container img:nth-child(7) { animation-delay: 42s; }
+
+/* Blowing fade animation (controlled, no cutoff) */
+@keyframes fadeBlow {
+  0% { opacity: 0; transform: scale(1); }
+  5% { opacity: 1; transform: scale(1.02); }
+  20% { opacity: 1; transform: scale(1.05); } /* gentle blow */
+  25% { opacity: 0; transform: scale(1.08); }
+  100% { opacity: 0; }
+}
+
+
+
+
+
+
+/* Stats Section */
+.stat-box {
+  background-color: #002147;
+  transition: all 0.3s ease-in-out;
+}
+
+.stat-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.counter {
+  font-size: 2rem;
+  transition: color 0.3s ease;
+}
+
+.stat-box:hover .counter {
+  color: #ffba00;
+}
+
+
+/* Slider */
+.slider-container {
+  position: relative;
+  width: 95%;              /* leave small space on both sides */
+  max-width: 1200px;       /* prevents images from stretching too wide */
+  height: 500px;
+  margin: 160px auto 0;    /* center horizontally */
+  overflow: hidden;
+  border-radius: 8px;      /* optional rounded edges */
+  z-index: 0;              /* ensure slider is below clickable elements */
+}
+
+.slider-container img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #fff;
+  opacity: 0;
+  animation: fadeBlow 49s infinite;
+  margin-top: 50px;
+
+  /* ✅ Fixes the blocking issue */
+  z-index: -1;             /* send images behind other elements */
+  pointer-events: none;    /* allow clicks through invisible images */
+}
+
+/* Loop images with delays */
+.slider-container img:nth-child(1) { animation-delay: 0s; }
+.slider-container img:nth-child(2) { animation-delay: 7s; }
+.slider-container img:nth-child(3) { animation-delay: 14s; }
+.slider-container img:nth-child(4) { animation-delay: 21s; }
+.slider-container img:nth-child(5) { animation-delay: 28s; }
+.slider-container img:nth-child(6) { animation-delay: 35s; }
+.slider-container img:nth-child(7) { animation-delay: 42s; }
+
+/* Blowing fade animation */
+@keyframes fadeBlow {
+  0% { opacity: 0; transform: scale(1); }
+  5% { opacity: 1; transform: scale(1.02); }
+  20% { opacity: 1; transform: scale(1.05); } /* gentle blow */
+  25% { opacity: 0; transform: scale(1.08); }
+  100% { opacity: 0; }
+}

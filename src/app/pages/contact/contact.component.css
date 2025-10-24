@@ -1,0 +1,52 @@
+.contact_form_wrapper {
+  background: linear-gradient(135deg, #f9f9f9, #e3f2fd); /* soft gradient */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact_form input,
+.contact_form textarea {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.primary-btn {
+  background: #ffba00; /* red button */
+  color: #041e38;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  border-radius: 6px;
+  transition: background 0.5s ease;
+}
+
+.primary-btn:hover {
+  background: #f1d104e3; /* darker red on hover */
+}
+
+.submit{
+  color: rgb(28, 210, 28);
+  font-style: normal;
+  font-size: medium;
+}
+
+
+.primary-btn {
+  background-color: orange;   /* normal blue */
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.primary-btn:hover:not(:disabled) {
+  background-color: rgb(96, 64, 6);   /* darker blue when hovered */
+}
+
+.primary-btn:disabled {
+  background-color: #cccccc;   /* greyed out */
+  color: #666666;
+  cursor: not-allowed;
+}

@@ -1,0 +1,29 @@
+.container{
+    pointer-events: none !important;
+}
+.related-product-area,.lattest-product-area,.single-product , .card{
+    pointer-events: none !important;
+}
+.row{
+    pointer-events: none !important;
+}
+
+/* Ensure pagination area is above all overlapping elements */
+#product-pagination {
+  position: relative;
+  z-index: 9999;
+}
+
+/* Force pagination buttons to always capture clicks */
+#product-pagination .page-link {
+  position: relative;
+  z-index: 10000;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* Diagnostic helper (optional) */
+* {
+  /* comment this after testing */
+  /* outline: 1px solid rgba(255, 0, 0, 0.05); */
+}

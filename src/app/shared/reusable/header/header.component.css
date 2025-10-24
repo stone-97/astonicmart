@@ -1,0 +1,522 @@
+/* Navbar base */
+/* .navbar {
+  background: #002147;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+} */
+
+/* Apply to ALL li, not just top-level */
+/* .navbar li {
+  position: relative;
+} */
+
+/* .navbar > ul > li {
+  display: inline-block;
+} */
+
+/* Top-level links */
+/* .navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar a:hover {
+  background: #004080;
+} */
+
+/* Dropdown menus */
+/* .navbar ul ul {
+  position: absolute;       NEW → make dropdowns overlay */
+  /* background: white;
+  min-width: 200px;
+  top: 100%;
+  left: 0;
+  border: 1px solid #ddd;
+  z-index: 1000; */
+
+  /* Hide by default */
+  /* opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease-in-out; */
+  /* padding: 5px 0;   extra hover room
+} */
+
+/* .navbar ul ul li {
+  display: block;
+}
+
+.navbar ul ul a {
+  color: #333;
+  padding: 10px;
+}
+
+.navbar ul ul a:hover {
+  background: orange;
+  color: #fff;
+} */
+
+/* Show dropdown on hover */
+/* .navbar li:hover > ul {
+  opacity: 1;
+  visibility: visible;
+} */
+/* 
+/* Submenus flyout */
+/* .navbar ul ul ul {
+  left: 100%;
+  top: 0; */ */
+  /* border: 1px solid #ddd;  NEW → keeps nested clean */
+  /* background: white;       NEW → consistent look
+} */
+
+/* Ensure dropdowns don’t push content */
+/* .navbar ul ul {
+  display: block;        NEW → force block for positioning
+} */
+
+/* Menu icon */
+/* .menu-icon {
+  font-size: 20px;
+  margin-right: 8px;
+} */
+
+
+
+
+
+
+/* Navbar base */
+/* .navbar {
+  background: #002147;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  position: relative;
+}
+
+.navbar > ul > li {
+  display: inline-block;
+} */
+
+/* Top-level links */
+/* .navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar a:hover {
+  background: #004080;
+} */
+
+/* Mega dropdown container */
+/* .mega-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border: 1px solid #ddd;
+  z-index: 1000;
+  display: block; */
+
+  /* Align neatly with navbar (not full width) */
+  /* width: 900px; adjust to match "Contact" width */
+  /* max-width: calc(100vw - 40px); */
+
+  /* Hidden by default */
+  /* opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease-in-out;
+  padding: 10px 15px;
+} */
+
+/* Rows inside mega dropdown */
+/* .dropdown-row {
+  display: flex;
+  justify-content: space-between; reduced spacing
+  margin-bottom: 10px;
+}
+
+.dropdown-row li {
+  flex: 1;
+  margin: 0 5px;
+}
+
+.mega-dropdown a {
+  color: #333;
+  padding: 8px 10px;
+  white-space: nowrap;
+}
+
+.mega-dropdown a:hover {
+  background: orange;
+  color: #fff;
+} */
+
+/* Show mega dropdown on hover */
+/* .navbar li:hover > .mega-dropdown {
+  opacity: 1;
+  visibility: visible;
+} */
+
+/* Submenu styling */
+/* .mega-dropdown ul {
+  position: static;
+  background: none;
+  border: none;
+  opacity: 1;
+  visibility: visible;
+  display: block;
+  margin-top: 6px;
+}
+
+.mega-dropdown ul li {
+  display: block;
+}
+
+.mega-dropdown ul a {
+  color: #555;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+.mega-dropdown ul a:hover {
+  background: #f0f0f0;
+  color: #000;
+} */
+
+/* Menu icon */
+/* .menu-icon {
+  font-size: 20px;
+  margin-right: 8px;
+} */
+
+/* ✅ Mobile responsive */
+/* @media (max-width: 992px) {
+  .mega-dropdown {
+    width: 100%;
+    position: static;
+    border: none;
+  }
+
+  .dropdown-row {
+    flex-direction: column;
+    margin-bottom: 0;
+  }
+
+  .dropdown-row li {
+    margin: 8px 0;
+  }
+}
+ */
+
+
+
+
+/* Flyout menu (for power tools like Grinders, Saws, etc.) */
+/* .mega-dropdown li ul li ul {
+  position:static;
+  top: 0;
+  left: 100%;
+  background: #fff;
+  min-width: 220px;
+  border: 1px solid #ddd;
+  display: none;
+  z-index: 1200;
+} */
+
+/* Show on hover */
+/* .mega-dropdown li ul li:hover > ul {
+  display: block;
+} */
+
+/* Prevent flyout menus from going off-screen */
+/* .mega-dropdown li ul li ul {
+  right: auto;   default: open to the right
+} */
+
+/* If the flyout is too close to the right edge, flip it left */
+/* .mega-dropdown li:hover > ul li:hover > ul {
+  left: 100%;
+}
+.mega-dropdown li ul li ul.flip-left {
+  left: auto;
+  right: 100%;
+} */
+
+/* Optional: keep all contained within white background */
+/* .mega-dropdown li ul li ul {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+} */
+
+
+
+
+
+
+/* ===============================
+   ✅ MEGA MENU FINAL ADJUSTMENTS
+   =============================== */
+
+/* General dropdown layout */
+/* .mega-dropdown,
+.mega-dropdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+} */
+
+/* Each column (row item) */
+/* .mega-dropdown > .dropdown-row > li {
+  position: relative;
+  padding: 10px 15px;
+  width: 230px;
+  white-space: nowrap;
+  background: #fff;
+} */
+
+/* Flyout arrow alignment */
+/* .mega-dropdown li > a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.mega-dropdown li > a:hover {
+  background-color: #f2f2f2;
+  color: #000;
+} */
+
+/* Submenu dropdown (2nd level) */
+/* .mega-dropdown li ul {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background: #fff;
+  min-width: 230px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 9999;
+  border-radius: 6px;
+  padding: 8px 0;
+} */
+
+/* Show submenu on hover */
+/* .mega-dropdown li:hover > ul {
+  display: block;
+} */
+
+/* Fix overlapping by spacing each item */
+/* .mega-dropdown li ul li {
+  padding: 6px 12px;
+  display: block;
+  white-space: normal;
+} */
+
+/* ✅ Add scrollbar if items exceed 5 */
+/* .mega-dropdown li ul {
+  max-height: 250px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #ccc #f9f9f9;
+} */
+
+/* For WebKit browsers
+.mega-dropdown li ul::-webkit-scrollbar {
+  width: 6px;
+}
+.mega-dropdown li ul::-webkit-scrollbar-track {
+  background: #f9f9f9;
+}
+.mega-dropdown li ul::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+} */
+
+/* ✅ Deep submenus (3rd and 4th levels like drills, grinders, etc.) */
+/* .mega-dropdown li ul li ul {
+  left: 100%;
+  top: 0;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+} */
+
+/* Prevent deep menus from overflowing the screen */
+/* .mega-dropdown li ul li ul li ul {
+  right: auto;
+}
+
+.mega-dropdown li:last-child > ul,
+.mega-dropdown li:nth-last-child(2) > ul {
+  left: auto;
+  right: 100%; flip if near screen edge
+} */
+
+/* ✅ Keep everything inside screen horizontally */
+/* .mega-dropdown {
+  max-width: 95vw;
+  overflow-x: auto;
+  background: #fff;
+  box-sizing: border-box;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+} */
+
+/* Make each dropdown row display neatly side by side */
+/* .dropdown-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+} */
+
+/* ✅ Special fix for Cleaning & Garden Supplies */
+/* .mega-dropdown li a[href*="cleaninandgardensupplies"],
+.mega-dropdown li a[href*="cleaningandgardensupplies"] {
+  white-space: nowrap;
+}
+
+.mega-dropdown li a[href*="cleaninandgardensupplies"]::after,
+.mega-dropdown li a[href*="cleaningandgardensupplies"]::after {
+  content: "▸";
+  margin-left: auto;
+  font-size: 14px;
+} */
+
+/* Ensure its dropdown doesn’t overflow screen */
+/* .mega-dropdown li a[href*="cleaninandgardensupplies"] + ul,
+.mega-dropdown li a[href*="cleaningandgardensupplies"] + ul {
+  max-height: 80vh;
+  overflow-y: auto;
+  right: auto;
+  left: 100%;
+} */
+
+
+
+
+
+
+
+body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .navbar {
+      background-color: #001f3f; /* dark navy */
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      padding: 0.8rem 1rem; /* adds slight height */
+    }
+    .navbar-brand img {
+      height: 120px; /* increased logo size */
+    }
+    .nav-link {
+      color: #ffffff !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+      padding: 0.7rem 1rem; /* more space between links */
+    }
+    .nav-link:hover {
+      color: #ffba00 !important;
+    }
+    .nav-link.active {
+      color: #ffba00 !important;
+    }
+    .navbar-toggler {
+      border: none;
+      outline: none;
+    }
+    .navbar-toggler-icon {
+      filter: invert(1); /* makes toggler white */
+    }
+    .shop-icon {
+      margin-right: 6px;
+      color: #ffba00;
+    }
+    /* Aligns 'Shop by Category' closer to logo */
+    .shop-category {
+      margin-left: 20px;
+    }
+    /* Adds balanced spacing between menu items */
+    .navbar-nav .nav-item {
+      margin-right: 10px;
+    }
+
+    @media (max-width: 991px) {
+      .navbar-nav .nav-item {
+        margin-right: 0;
+      }
+      .shop-category {
+        margin-left: 0;
+      }
+    }
+
+
+
+     .navbar {
+    background-color: #001f3f; /* dark navy */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 0.8rem 1rem;
+  }
+  .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    padding: 0.6rem 1.2rem;
+  }
+  .nav-link:hover,
+  .nav-link.active {
+    color: #ffba00 !important;
+  }
+  .navbar-toggler {
+    border: none;
+    outline: none;
+  }
+  .navbar-toggler-icon {
+    filter: invert(1);
+  }
+  .dropdown-menu {
+    border: none;
+    border-radius: 6px;
+  }
+  .dropdown-item {
+    font-weight: 500;
+    padding: 0.6rem 1.2rem;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  .dropdown-item:hover {
+    background-color: #ffba00;
+    color: #fff;
+  }
+

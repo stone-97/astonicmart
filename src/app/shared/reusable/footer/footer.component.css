@@ -1,0 +1,22 @@
+  /* <!-- Footer Hover Styles --> */
+  
+    .footer-links a {
+      color: #87CEEB;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: #FFD700; /* Gold hover effect */
+    }
+
+    .footer-text a {
+      color: #87CEEB;
+      text-decoration: none;
+    }
+
+    .footer-text a:hover {
+      color: #FFD700;
+    }
+
+/* <!-- End footer Area --> */
